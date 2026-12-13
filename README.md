@@ -62,7 +62,7 @@ python -m unittest discover -s tests -v
 
 ## Streamlit Community Cloud
 
-Push the repository to GitHub and create a Streamlit Community Cloud app pointing to `app.py`. `requirements.txt` installs Python dependencies and `packages.txt` requests OpenJDK 17. In app settings, add `ADMIN_PASSWORD` to Secrets to enable claim review. SQLite is local ephemeral storage on Community Cloud: records may be lost on restart, rebuild, or instance replacement. For production persistence, replace SQLite with a managed PostgreSQL service and protect credentials with Streamlit secrets.
+Push the repository to GitHub and create a Streamlit Community Cloud app pointing to `app.py`. Community Cloud currently uses Debian 11 and defaults to Python 3.12; keep Python 3.12 selected in the app's Advanced settings. `requirements.txt` resolves to releases compatible with Python 3.12. `packages.txt` installs Debian Bullseye's `openjdk-11-jre-headless`, which provides Java 11 for Owlready2's bundled Pellet reasoner. Pellet was tested with Java 11 against the repository ontology and the category-change inference test passed. In app settings, add `ADMIN_PASSWORD` to Secrets to enable claim review. SQLite is local ephemeral storage on Community Cloud: records may be lost on restart, rebuild, or instance replacement. For production persistence, replace SQLite with a managed PostgreSQL service and protect credentials with Streamlit secrets.
 
 ## GitHub upload
 
