@@ -52,6 +52,8 @@ Open `ontology/LostAndFound.owl` in Protégé. In the Reasoner menu choose Pelle
 
 The application invokes Pellet using Owlready2 `sync_reasoner_pellet`; it does not substitute Python rules for OWL inference. The Knowledge Base page shows ontology vocabulary. Smart Matching displays Pellet output alongside the independent score.
 
+For copy-ready Protégé DL Query expressions, expected results, an optional SPARQL query, and a category-change demonstration, see [`PROTEGE_QUERIES.md`](PROTEGE_QUERIES.md).
+
 ## Tests and example scenarios
 
 ```powershell
